@@ -1,8 +1,8 @@
-version: 0.20.2
+version: 0.20.3
 files:
-  - url: https://github.com/ghaud21-art/dingdong/releases/download/v0.20.2/Dingdong-Setup-0.20.2.exe
-    sha512: Y7Xcu7g8OLCKeQMNIqF6OaYRqH6bXhjGt3UYJkW1UHYdzjHG5q4CsX7YR6sMdZcePRtIAoc5P6VqBj2jZfYBBA==
-    size: 122818769
-path: https://github.com/ghaud21-art/dingdong/releases/download/v0.20.2/Dingdong-Setup-0.20.2.exe
-sha512: Y7Xcu7g8OLCKeQMNIqF6OaYRqH6bXhjGt3UYJkW1UHYdzjHG5q4CsX7YR6sMdZcePRtIAoc5P6VqBj2jZfYBBA==
-releaseDate: '2026-12-01T22:43:26.809Z'
+  - url: https://github.com/ghaud21-art/dingdong/releases/download/v0.20.3/Dingdong-Setup-0.20.3.exe
+    sha512: 9MPNzSQ1R+2EF7/HX3xI3tnjWwBNBO5jtHigcoZw6dOAkdFUkilxBjVbN0yeIL4wef67G6uekQZYnyFr195Hlg==
+    size: 122819099
+path: https://github.com/ghaud21-art/dingdong/releases/download/v0.20.3/Dingdong-Setup-0.20.3.exe
+sha512: 9MPNzSQ1R+2EF7/HX3xI3tnjWwBNBO5jtHigcoZw6dOAkdFUkilxBjVbN0yeIL4wef67G6uekQZYnyFr195Hlg==
+releaseDate: '2026-12-09T23:32:57.288Z'
